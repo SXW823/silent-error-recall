@@ -1,0 +1,5 @@
+library(gsynth)
+# gsynth(Y ~ D, EM = TRUE, inference = "parametric")
+a <- gsynth(Y ~ D, data = d, EM = FALSE, inference = "parametric")
+b <- gsynth(Y ~ D, data = d, EM = TRUE, inference = "nonparametric")
+c <- otherpkg::gsynth(Y ~ D, EM = TRUE, inference = "parametric")

@@ -1,0 +1,29 @@
+id: willoughby-hoye-nmr-file-order
+title: Willoughby–Hoye NMR 脚本依赖操作系统的文件顺序
+kind: software
+field: 化学
+status: draft
+last_checked: 2026-12-22
+affected:
+  package: nmr-data_compilation.py（2014 年随论文发布的脚本，没有版本号）
+  ecosystem: 独立脚本
+  versions: 2019 年修正版之前
+silent: true
+trigger:
+  code: 使用原版脚本，读取文件后没有强制排序。
+  data: 所在系统返回的频率文件和 NMR 文件顺序不一致。原文中 Linux（Ubuntu 16）出错，Windows 10 正常。
+effect: 自由能可能与另一个构象的化学位移配对，算出的平均化学位移出错。
+self_check:
+  - 查看 read_gaussian_outputfiles 函数是否对文件列表排序。
+  - 用修正版脚本，或在另一种操作系统上重跑，比较化学位移。
+fix: 使用 2019 年论文支持信息中的修正版。它强制排序，并检查文件是否匹配。
+evidence:
+  level: example         # 只有单个案例演示，没有系统重跑
+  summary: 同一化合物在不同系统上的碳位移最多相差约 3.3 ppm，但该例选出的正确结构没有改变。原方法论文当时约有 130 次引用。
+  caveat: 引用次数不等于受影响的论文数。没有找到对这些论文的系统重跑。
+sources:
+  - {what: 发现并修正问题的论文, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6919963"}
+detect:
+  rule: py_function_without
+  function: read_gaussian_outputfiles
+  calls: [sort, sorted]

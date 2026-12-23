@@ -1,0 +1,30 @@
+id: willoughby-hoye-nmr-file-order
+title: Willoughby-Hoye NMR script depends on the operating system's file order
+kind: software
+field: chemistry
+status: draft
+last_checked: 2026-12-22
+affected:
+  package: nmr-data_compilation.py (released with a 2014 paper, no version number)
+  ecosystem: standalone script
+  versions: before the 2019 corrected version
+silent: true
+trigger:
+  code: The original script is used, and files are not explicitly sorted after being read.
+  data: The system returns frequency files and NMR files in different orders. In the source paper Linux (Ubuntu 16) went wrong and Windows 10 did not.
+effect: Free energies can be paired with the chemical shifts of another conformer, giving wrong averaged shifts.
+self_check:
+  - Run checks/nmr.py in the folder that holds the .out files to see whether frequency and NMR files are mismatched. It only reflects the file order on the current computer.
+  - Check whether read_gaussian_outputfiles sorts the file list.
+  - Re-run with the corrected script, or on another operating system, and compare chemical shifts.
+fix: Use the corrected version in the supporting information of the 2019 paper. It forces sorting and checks that files match.
+evidence:
+  level: example         # a single demonstrated case, no systematic re-run
+  summary: For the same compound, carbon shifts differed between systems by up to about 3.3 ppm, but the correct structure was still selected. The original method paper had about 130 citations at the time.
+  caveat: Citations are not affected papers. We found no systematic re-run of the citing papers.
+sources:
+  - {what: paper that found and corrected the problem, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6919963"}
+detect:
+  rule: py_function_without
+  function: read_gaussian_outputfiles
+  calls: [sort, sorted]

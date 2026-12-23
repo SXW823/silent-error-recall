@@ -1,0 +1,34 @@
+id: gsynth-ifeem-parametric-se
+title: gsynth 在 IFE-EM 加参数自助法时低估标准误
+kind: software
+field: 社会科学 / 因果推断
+status: draft            # 尚未由第二个人复核
+last_checked: 2026-12-22
+affected:
+  package: gsynth
+  ecosystem: R
+  versions: ">=1.0.2,<1.3.1"
+silent: true             # 不报错，也没有警告
+trigger:
+  code: 调用 gsynth() 时 EM = TRUE，并使用 inference = "parametric"。1.3.0 的默认 inference 就是 "parametric"，只写 EM = TRUE 也会触发。
+  data: 因子数越多、拟合越过度，标准误被低估得越严重。因子数为 0 时，原作者认为不太可能受影响。
+effect: 自助法使用样本内残差，跳过了留一预测误差这一步，使标准误过小、显著性被夸大。
+self_check:
+  - 查看代码中的 EM 和 inference 参数，以及当时的 gsynth 版本。
+  - 改用 EM = FALSE（即 GSC）重跑，比较标准误和显著性。
+fix: 升级到 1.3.1 或更高版本。1.3.1 起这一组合会给出警告并改用非参数自助法。只补上缺失的步骤不足以保证推断有效，这是软件作者本人的看法。
+evidence:
+  level: rerun           # 有人用真实已发表研究重跑过
+  summary: 重分析了 3 篇 APSR 论文，三篇都有结论失去显著性，但程度不同，部分结论保留。软件作者承认实现错误，但对其中一项结果的解读有不同意见。
+  caveat: 3 篇论文来自同一期刊，不能推算总体受影响比例。
+sources:
+  - {what: 重分析论文, url: "https://arxiv.org/pdf/2606.18113"}
+  - {what: 软件作者回应, url: "https://yiqingxu.org/public/gsynth-note.pdf"}
+  - {what: 源代码（核对了 1.2.1、1.3.0、1.3.1 的默认参数）, url: "https://github.com/xuyiqing/gsynth"}
+detect:
+  rule: r_call
+  function: gsynth
+  namespaces: [gsynth]
+  all:
+    - {arg: EM, is: ["TRUE", "T"]}
+    - {arg: inference, is: ['"parametric"', '"para"'], if_missing: match_if_version, version: "==1.3.0"}

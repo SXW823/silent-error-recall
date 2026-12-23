@@ -1,0 +1,228 @@
+{
+ "deseq2/20542584": [],
+ "deseq2/20811772": [],
+ "deseq2/21044820": [],
+ "deseq2/21234538": [],
+ "deseq2/21307920": [],
+ "deseq2/21325559": [],
+ "deseq2/21789220": [],
+ "deseq2/21885656": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/21885656/CRISPRi-seq_RNA-seq_code.zip/bsub-crispri-root-v1.0.0/R/01_crispri_lb_screen.R",
+   "line": 293,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/21885656/CRISPRi-seq_RNA-seq_code.zip/bsub-crispri-root-v1.0.0/R/03_crispri_root_vs_liquid.R",
+   "line": 275,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/21885656/CRISPRi-seq_RNA-seq_code.zip/bsub-crispri-root-v1.0.0/R/03_crispri_root_vs_liquid.R",
+   "line": 296,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/21885656/CRISPRi-seq_RNA-seq_code.zip/bsub-crispri-root-v1.0.0/R/03_crispri_root_vs_liquid.R",
+   "line": 312,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/21885656/CRISPRi-seq_RNA-seq_code.zip/bsub-crispri-root-v1.0.0/R/08_generation_calibration.R",
+   "line": 271,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/22033345": [],
+ "deseq2/23043829": [],
+ "deseq2/23184628": [],
+ "deseq2/23223697": [],
+ "deseq2/23577994": [],
+ "deseq2/23721580": [],
+ "deseq2/23883817": [],
+ "deseq2/24082100": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24082100/Farr2026_p63_scripts/CUTandRUN/2_p63_CUTandRUN_analysis.R",
+   "line": 1184,
+   "version": "1.52.0",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24082100/Farr2026_p63_scripts/CUTandRUN/2_p63_CUTandRUN_analysis.R",
+   "line": 1508,
+   "version": "1.52.0",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24082100/Farr2026_p63_scripts/RNAseq/1_Master_Generation.R",
+   "line": 193,
+   "version": "1.52.0",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24082100/Farr2026_p63_scripts/RNAseq/1_Master_Generation.R",
+   "line": 316,
+   "version": "1.52.0",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24082100/Farr2026_p63_scripts/RNAseq/1_Master_Generation.R",
+   "line": 441,
+   "version": "1.52.0",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/24162477": [],
+ "deseq2/24271893": [],
+ "torch/4422025": [],
+ "torch/4435063": [],
+ "torch/4482793": [],
+ "torch/4486327": [],
+ "torch/4486795": [],
+ "torch/4569502": [],
+ "torch/4632236": [],
+ "torch/4641983": [],
+ "torch/4661601": [],
+ "torch/4718519": [],
+ "torch/4731175": [],
+ "torch/4764100": [],
+ "torch/4895203": [
+  {
+   "id": "pytorch-numpy-worker-seed",
+   "title": "PyTorch 多进程加载数据时 NumPy 随机数重复",
+   "file": "torch/4895203/gpauloski-BERT-PyTorch-8356d56/src/dataset.py",
+   "line": 141,
+   "version": "1.7.1",
+   "note": "DataLoader 位于 run_pretraining.py:393, dataset.py:473；经由 self._mask_input()",
+   "data_condition": "与数据无关。需要以 fork 方式启动进程，这是 Linux 的常见情形。",
+   "self_check": [
+    "打印每个 worker 前几个样本的随机数，看是否相同。"
+   ],
+   "evidence": "prevalence"
+  }
+ ],
+ "torch/4915843": [],
+ "torch/5079802": [],
+ "torch/5090317": [],
+ "torch/5224947": [],
+ "torch/5507397": [],
+ "era5/24323625": [],
+ "era5/25231436": [],
+ "era5/25274462": [],
+ "era5/25283587": [],
+ "era5/25284863": [],
+ "era5/25316135": [],
+ "era5/25329770": [
+  {
+   "id": "era5-stratosphere-2000-2006",
+   "title": "ERA5 在 2000–2006 年平流层下部偏冷",
+   "file": "era5/25329770/ai-nwp-fp16-1.1.0/nwpprec/download.py",
+   "line": 81,
+   "version": "未知",
+   "note": "请求内容由变量传入，年份和气压层需人工查看",
+   "data_condition": "主要是平流层下部和对流层顶附近的温度，也涉及平流层湿度和臭氧。对流层中下部差别很小。",
+   "self_check": [
+    "确认研究的年份和气压层是否与受影响范围重叠。",
+    "用 ERA5.1 替换 2000–2006 年数据，重算趋势。"
+   ],
+   "evidence": "official"
+  }
+ ],
+ "era5/25372505": [],
+ "era5/25377448": []
+}

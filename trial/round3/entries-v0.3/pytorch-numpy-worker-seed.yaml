@@ -1,0 +1,27 @@
+id: pytorch-numpy-worker-seed
+title: PyTorch 多进程加载数据时 NumPy 随机数重复
+kind: software
+field: 机器学习（用于各学科）
+status: draft
+last_checked: 2026-12-22
+affected:
+  package: torch
+  ecosystem: Python
+  versions: "<1.9.0"
+silent: true
+trigger:
+  code: 自定义 Dataset 的 __getitem__ 使用 np.random，DataLoader 的 num_workers 大于 0，且没有在 worker_init_fn 中重新设种子。
+  data: 与数据无关。需要以 fork 方式启动进程，这是 Linux 的常见情形。
+effect: 各进程产生相同的随机增强，每个 epoch 也可能重复，实际的数据多样性低于论文所述。
+self_check:
+  - 打印每个 worker 前几个样本的随机数，看是否相同。
+fix: 升级到 1.9.0 或更高版本，或在 worker_init_fn 中为 NumPy 设置不同种子，并让种子随 epoch 变化。
+evidence:
+  level: prevalence      # 有普遍性调查，没有结论影响的重跑
+  summary: 一位开发者分析了 10 万多个导入 PyTorch 的仓库。在满足条件且可分析的项目中，95% 以上存在这个问题。
+  caveat: 来自博客而非论文，没有测量对准确率或已发表结论的影响。作者说影响有时很小，有时严重。
+sources:
+  - {what: 普遍性调查, url: "https://tanelp.github.io/posts/a-bug-that-plagues-thousands-of-open-source-ml-projects/"}
+  - {what: "修复提交（PR 56488；核对了 1.8.1 与 1.9.0 的源代码）", url: "https://github.com/pytorch/pytorch/commit/aec83ff45ebd2cb3d4890cc97bffb1f367386392"}
+detect:
+  rule: py_torch_numpy_worker

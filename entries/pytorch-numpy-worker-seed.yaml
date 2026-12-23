@@ -1,0 +1,28 @@
+id: pytorch-numpy-worker-seed
+title: Repeated NumPy random numbers in PyTorch multi-process data loading
+kind: software
+field: machine learning (used across disciplines)
+status: draft
+last_checked: 2026-12-22
+affected:
+  package: torch
+  ecosystem: Python
+  versions: "<1.9.0"
+silent: true
+trigger:
+  code: A custom Dataset uses np.random in __getitem__, the DataLoader has num_workers above 0, and worker_init_fn does not reseed NumPy.
+  data: Independent of the data. Workers must be started by fork, which is common on Linux.
+effect: Workers produce the same random augmentations, and epochs may repeat too, so real data diversity is lower than described.
+self_check:
+  - Run checks/pytorch.py in the environment used at the time. If either line is True and your Dataset uses np.random, review it. The result only describes the environment it runs in; to check past training, reinstall the PyTorch version used then.
+  - Print the random numbers of the first few samples of each worker and see whether they are the same.
+fix: Upgrade to 1.9.0 or later, or give NumPy a different seed per worker in worker_init_fn and make it change with each epoch.
+evidence:
+  level: prevalence      # prevalence survey only, no re-run of conclusions
+  summary: A developer analysed more than 100,000 repositories that import PyTorch. Over 95% of the eligible projects that could be analysed had the problem.
+  caveat: This is a blog post, not a paper, and it did not measure the effect on accuracy or published conclusions. Its author says the effect is sometimes small and sometimes severe.
+sources:
+  - {what: prevalence survey, url: "https://tanelp.github.io/posts/a-bug-that-plagues-thousands-of-open-source-ml-projects/"}
+  - {what: "fix commit (PR 56488; source checked in 1.8.1 and 1.9.0)", url: "https://github.com/pytorch/pytorch/commit/aec83ff45ebd2cb3d4890cc97bffb1f367386392"}
+detect:
+  rule: py_torch_numpy_worker

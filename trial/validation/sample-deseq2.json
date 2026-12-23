@@ -1,0 +1,440 @@
+[
+ [
+  "25526370",
+  "2026-12-22",
+  "Custom analysis code for \"Protein-driven colloid-osmotic pressure controls nucle",
+  "seen in round 1"
+ ],
+ [
+  "25519071",
+  "2026-12-22",
+  "Analysis code and functional assay data for: Unraveling the potential toxicity o",
+  "seen in round 1"
+ ],
+ [
+  "25507072",
+  "2026-12-21",
+  "CPG_NSCLC_RNAseq: tumor RNA-seq analysis code for urinary CPG in never-smoker NS",
+  "seen in round 1"
+ ],
+ [
+  "25445794",
+  "2026-12-20",
+  "rnaseq-flow offline Singularity container bundle (v1.10.0)",
+  "seen in round 1"
+ ],
+ [
+  "25390049",
+  "2026-12-18",
+  "DINAMIC QIIME2 amplicon pipeline",
+  "seen in round 1"
+ ],
+ [
+  "25278575",
+  "2026-12-16",
+  "B-less PMOS",
+  "seen in round 1"
+ ],
+ [
+  "25245688",
+  "2026-12-15",
+  "rna-seq-salmon-deseq2",
+  "seen in round 1"
+ ],
+ [
+  "25231731",
+  "2026-12-15",
+  "Code and data for: Plasma physiology and whole-blood transcriptomes diverge acro",
+  "seen in round 1"
+ ],
+ [
+  "25218573",
+  "2026-12-15",
+  "RNA-seq analysis code: strain-dependent responses to chronic restraint stress",
+  "seen in round 1"
+ ],
+ [
+  "25208939",
+  "2026-12-14",
+  "Analysis code: quantitative decoupling of lung parenchyma from the vasculature i",
+  "seen in round 1"
+ ],
+ [
+  "24855007",
+  "2026-12-14",
+  "Reproducible RNA-seq Analysis Workflow for Dorema aucheri-Derived Carbon Quantum",
+  "seen in round 1"
+ ],
+ [
+  "25132940",
+  "2026-12-12",
+  "Complement gene expression in rat astrocyte cultures exposed to 50 or 500 nm pol",
+  "seen in round 1"
+ ],
+ [
+  "25126308",
+  "2026-12-12",
+  "AdipoOdyssey",
+  "seen in round 1"
+ ],
+ [
+  "25123714",
+  "2026-12-12",
+  "DESeq2 analyses of breed- and race outcome-associated whole-blood RNA-seq respon",
+  "seen in round 1"
+ ],
+ [
+  "25027516",
+  "2026-12-09",
+  "github.com/MethodsDev/Diff-Splice-Finder/count_introns",
+  "seen in round 1"
+ ],
+ [
+  "23791986",
+  "2026-10-30",
+  "Analysis code for: Dengue virus serotype 3 exposure induces an early inflammator",
+  "seen in round 1"
+ ],
+ [
+  "24938808",
+  "2026-12-07",
+  "Code and results for: Enhancing Statistical Rigor in Differential Expression Ana",
+  "seen in round 1"
+ ],
+ [
+  "24930306",
+  "2026-12-07",
+  "Analysis code for drought and heat stress responses in maize tissue microbiomes",
+  "seen in round 1"
+ ],
+ [
+  "24797559",
+  "2026-12-03",
+  "Single-cell RNA-seq analysis code: splenocytes and CD8 T cells from WT and MCT4 ",
+  "seen in round 1"
+ ],
+ [
+  "24792981",
+  "2026-12-03",
+  "How to trust AI for bioinformatics: Validated agentic workflows for public GEO g",
+  "seen in round 1"
+ ],
+ [
+  "24785056",
+  "2026-12-03",
+  "duck-syrinx-multiome: analysis code for the duck syrinx left-right asymmetry and",
+  "seen in round 1"
+ ],
+ [
+  "24756317",
+  "2026-12-02",
+  "Analysis code for: BRAF V600E versus RAS-mutant papillary thyroid carcinoma – tr",
+  "seen in round 1"
+ ],
+ [
+  "24750606",
+  "2026-12-02",
+  "locienxhl/Gastruloid_SR: v1.0.0 - Manuscript Publication Release",
+  "seen in round 1"
+ ],
+ [
+  "24679599",
+  "2026-11-30",
+  "niekwit/rna-seq-star-tetranscripts: v0.9.0",
+  "seen in round 1"
+ ],
+ [
+  "24665611",
+  "2026-11-29",
+  "Strongylus vulgaris Reference Genome Post-Curation Annotation, Multiomics, and C",
+  "seen in round 1"
+ ],
+ [
+  "24597444",
+  "2026-11-27",
+  "QSARM: Quantitative Structure-Activity Relationship Modeler with multi-omics tar",
+  "seen in round 1"
+ ],
+ [
+  "24562965",
+  "2026-11-26",
+  "R analysis scripts and processed data for Strain-Resolved Transcriptional Respon",
+  "seen in round 1"
+ ],
+ [
+  "24540749",
+  "2026-11-25",
+  "Conteneurs Apptainer - pipeline persister cells",
+  "seen in round 1"
+ ],
+ [
+  "24475067",
+  "2026-11-23",
+  "Reproduction code and analytical data for \"Genome architecture and duplication-a",
+  "seen in round 1"
+ ],
+ [
+  "24463189",
+  "2026-11-23",
+  "OmicChain: certified, verifiable RNA-seq differential expression analyses",
+  "seen in round 1"
+ ],
+ [
+  "24213668",
+  "2026-11-14",
+  "Analysis code for: Caenorhabditis elegans HLH-30 has age-dependent effects on th",
+  "seen in round 1"
+ ],
+ [
+  "24395195",
+  "2026-11-20",
+  "niekwit/atac-seq: v0.4.0",
+  "seen in round 1"
+ ],
+ [
+  "24381828",
+  "2026-11-19",
+  "RNASeq_Visualization_Workshop: RNA-seq QC and visualization in R with an interac",
+  "seen in round 1"
+ ],
+ [
+  "24319616",
+  "2026-11-17",
+  "Bulk RNA-seq analysis code: CD8 T cells, WT vs MCT4 KO with or without DCA",
+  "seen in round 1"
+ ],
+ [
+  "24280561",
+  "2026-11-16",
+  "Immune regulatory type 2 conventional dendritic cells restrain tumor-specific T ",
+  "no single small zip"
+ ],
+ [
+  "24271893",
+  "2026-11-16",
+  "Code and results for \"GDF11 Elicits a Negligible Transcriptional Response in an ",
+  "INCLUDED"
+ ],
+ [
+  "24162477",
+  "2026-11-13",
+  "Single-Cell Dissection of Regionally Specialized Stem Cell Niches in the Small I",
+  "INCLUDED"
+ ],
+ [
+  "24157483",
+  "2026-11-12",
+  "nf-core/rnaseq: nf-core/rnaseq v3.28.0 - Nickel Narwhal",
+  "target not used in code"
+ ],
+ [
+  "24148676",
+  "2026-11-12",
+  "Figure reproduction code for Signaling Regulation and Spheroid-Based Differentia",
+  "no single small zip"
+ ],
+ [
+  "24082100",
+  "2026-11-11",
+  "Bioinformatic analysis and figure generation code for \"p63 regulates stem cell m",
+  "INCLUDED"
+ ],
+ [
+  "24141783",
+  "2026-11-11",
+  "R-ODAF-Shiny: An Interactive and Reproducible Transcriptomics Analysis Framework",
+  "no single small zip"
+ ],
+ [
+  "21885656",
+  "2026-11-10",
+  "Code for CRISPRi-seq and RNA-seq analysis of B. subtilis on Arabidopsis roots",
+  "INCLUDED"
+ ],
+ [
+  "24002543",
+  "2026-11-06",
+  "Analysis code for \"Ferroptosis-associated lipid peroxidation as a shared pathoge",
+  "no single small zip"
+ ],
+ [
+  "23799643",
+  "2026-11-04",
+  "Airway RNA-seq on Eddie with Nextflow and nf-core: reproducible reanalysis of GS",
+  "no single small zip"
+ ],
+ [
+  "23883817",
+  "2026-11-02",
+  "ACMLab-iBET/TAM-Lectins-CRISPR: Version 1.0.0 – Manuscript analysis code",
+  "INCLUDED"
+ ],
+ [
+  "23721580",
+  "2026-10-28",
+  "Endocannabinoid system remodeling in human myopathies: a meta-analysis of skelet",
+  "INCLUDED"
+ ],
+ [
+  "23577994",
+  "2026-10-22",
+  "sawers-rellan-labs/MaizExpressN: MaizExpressN",
+  "INCLUDED"
+ ],
+ [
+  "23426173",
+  "2026-10-16",
+  "ADAMTSL4 deficiency disrupts vascular smooth muscle matricellular integrity and ",
+  "no single small zip"
+ ],
+ [
+  "21380001",
+  "2026-07-17",
+  "Human Hair-Bearing Skin Organoids reveal Cell Type Specific Susceptibility and I",
+  "no single small zip"
+ ],
+ [
+  "23397057",
+  "2026-10-15",
+  "rokitalab/PedBrainTumor-miR-TME: v1.0.0 - Preprint and initial manuscript submis",
+  "no single small zip"
+ ],
+ [
+  "23223697",
+  "2026-10-07",
+  "snakemake-workflows/rna-seq-star-deseq2: v3.1.2",
+  "INCLUDED"
+ ],
+ [
+  "23184628",
+  "2026-10-06",
+  "R code and input files for \"Distinct Cellular Responses of BPH-1 Cells to Daidze",
+  "INCLUDED"
+ ],
+ [
+  "23043829",
+  "2026-09-29",
+  "jieunesther/pllp_RNAseq: v1.1.0",
+  "INCLUDED"
+ ],
+ [
+  "22981171",
+  "2026-09-26",
+  "CREPAS: a reproducible nascent chromatin sequencing analysis pipeline for epigen",
+  "target not used in code"
+ ],
+ [
+  "22842096",
+  "2026-09-21",
+  "Predicting and discovering novel geroprotective compounds through modulating con",
+  "no single small zip"
+ ],
+ [
+  "22738941",
+  "2026-09-14",
+  "scRNA-seq Analysis Pipeline for Skeletal Muscle Regeneration Across Aging (Young",
+  "no single small zip"
+ ],
+ [
+  "22137894",
+  "2026-08-28",
+  "Code for manuscript \"Multi-Omics Machine Learning Identifies a Blood Transcripto",
+  "no single small zip"
+ ],
+ [
+  "22012344",
+  "2026-08-19",
+  "A Cross-Species Systems Genetics Framework Identifies Causal Genes in Diabetic N",
+  "no single small zip"
+ ],
+ [
+  "22033345",
+  "2026-08-20",
+  "rPAL-seq: pipeline for glycoRNA sequencing and analysis",
+  "INCLUDED"
+ ],
+ [
+  "21860959",
+  "2026-08-14",
+  "Analysis code for the anastomosable hiPSC-organ platform: lumen distance and tra",
+  "no single small zip"
+ ],
+ [
+  "21789220",
+  "2026-08-04",
+  "Analysis code for \"Sustained Hypoxia Induces Divergent Response Patterns in Card",
+  "INCLUDED"
+ ],
+ [
+  "21543719",
+  "2026-07-25",
+  "Cell-state-dependent NRF2 programmes and selective mitochondrial-associated tran",
+  "no single small zip"
+ ],
+ [
+  "21429873",
+  "2026-07-18",
+  "Tirzepatide-responsive liver programs in mouse MASH: transcriptomics analysis an",
+  "no single small zip"
+ ],
+ [
+  "21399578",
+  "2026-07-16",
+  "NKX2.1 transcription factor binding site variants: trained models and code",
+  "no single small zip"
+ ],
+ [
+  "18319121",
+  "2026-07-13",
+  "Data and code from: Gene expression and alternative splicing regulate phenotypic",
+  "no single small zip"
+ ],
+ [
+  "21325559",
+  "2026-07-12",
+  "Code and derived data for: Conflicting Molecular Hallmarks of Lipedema Reflect C",
+  "INCLUDED"
+ ],
+ [
+  "21307920",
+  "2026-07-11",
+  "GSE320498 BALB/c Adriamycin Nephropathy Substrain Re-analysis: Reviewer-Response",
+  "INCLUDED"
+ ],
+ [
+  "21234538",
+  "2026-07-07",
+  "APS Multi-Omics Systems Pharmacology — Analysis Code",
+  "INCLUDED"
+ ],
+ [
+  "21044820",
+  "2026-06-29",
+  "Huang_WarburgCAC_Omics: analysis code for the tumor-intrinsic Warburg effect in ",
+  "INCLUDED"
+ ],
+ [
+  "20844823",
+  "2026-06-25",
+  "rna-seq-star-deseq2",
+  "seen in round 1"
+ ],
+ [
+  "20811772",
+  "2026-06-23",
+  "nf-core/differentialabundance: v2.0.0 - 2026-06-23",
+  "INCLUDED"
+ ],
+ [
+  "20563029",
+  "2026-06-05",
+  "CompForce: a platform for computational cell fate engineering transcription fact",
+  "no single small zip"
+ ],
+ [
+  "20542584",
+  "2026-06-04",
+  "mythreyelab/Hedgehog-ovarianimmune-TCGA: v1.0.0 — Initial release",
+  "INCLUDED"
+ ]
+]

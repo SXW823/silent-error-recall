@@ -1,0 +1,37 @@
+id: deseq2-lfcshrink-replaced-counts
+title: DESeq2 lfcShrink and p-values use different counts
+kind: software
+field: genomics
+status: draft
+last_checked: 2026-12-22
+affected:
+  package: DESeq2
+  ecosystem: R
+  versions: ">=1.16.0"   # start based on the auditor's April 2017 date, not checked release by release; see fix for the upper end
+silent: true             # no notice before 1.54.1; later versions print a message when counts were replaced and warn when a significant gene changes sign
+trigger:
+  code: DESeq() is run, then lfcShrink() with type = "apeglm" or "normal", without useReplaced = TRUE or minReplicatesForReplace = Inf. type = "ashr" and unshrunken results() are not affected.
+  data: Some group has at least 7 replicates and outlier counts were actually replaced. Code alone cannot settle this.
+effect: P-values come from counts after outlier replacement, but shrunken fold changes come from the original counts. For some genes the reported direction can contradict the test.
+self_check:
+  - Run checks/deseq2.R on the object exactly as returned by DESeq(). A result of 0 means no counts were replaced and this entry does not affect you. Above 0, continue if shrinkage used type = "apeglm" or "normal" and useReplaced = TRUE was not set.
+  - For significant genes, compare the sign of log2FoldChange before and after shrinkage.
+  - Plot the per-sample counts of genes that change sign.
+fix: From release 1.54.1, set useReplaced = TRUE. In older versions, set minReplicatesForReplace = Inf in DESeq(); genes with outliers may then get no adjusted p-value. The default output of 1.54.1 is unchanged. From development version 1.55.6, DESeq() no longer replaces outliers.
+evidence:
+  level: rerun
+  summary: A preprint re-ran 190 cohorts. The published results of 175 involve this issue; 15 are controls. Its author reports that the main claims of 164 of the 175 (93.7%) are intact or only peripherally affected, while many single-gene values change.
+  caveat: The preprint is not peer reviewed and was produced by an independent researcher with AI agents. The maintainer first described the behaviour as intended and later added an option and a warning, so whether to call it an error is disputed.
+sources:
+  - {what: issue report and maintainer replies, url: "https://github.com/thelovelab/DESeq2/issues/136"}
+  - {what: official changelog, url: "https://bioconductor.org/packages/release/bioc/news/DESeq2/NEWS"}
+  - {what: 190-cohort preprint, url: "https://zenodo.org/records/24976063"}
+detect:
+  rule: r_call
+  function: lfcShrink
+  namespaces: [DESeq2]
+  min_replicates: 7        # default minReplicatesForReplace of DESeq()
+  none:
+    - {arg: type, is: ['"ashr"'], affected: ['"apeglm"', '"normal"']}
+    - {arg: useReplaced, is: ["TRUE", "T"]}
+  file_none: ['minReplicatesForReplace\s*=\s*Inf']

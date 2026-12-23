@@ -1,0 +1,35 @@
+id: gsynth-ifeem-parametric-se
+title: gsynth understates standard errors with IFE-EM and the parametric bootstrap
+kind: software
+field: social science / causal inference
+status: draft            # not yet reviewed by a domain expert
+last_checked: 2026-12-22
+affected:
+  package: gsynth
+  ecosystem: R
+  versions: ">=1.0.2,<1.3.1"
+silent: true             # no error and no warning
+trigger:
+  code: gsynth() is called with EM = TRUE and inference = "parametric". In 1.3.0 the default inference is "parametric", so EM = TRUE alone also triggers it.
+  data: The more factors and the stronger the overfitting, the more standard errors are understated. With zero factors, the original authors consider an effect unlikely.
+effect: The bootstrap uses in-sample residuals and skips the leave-one-out prediction-error step, which makes standard errors too small and overstates significance.
+self_check:
+  - Run checks/gsynth.R and look at the version, EM and inference. NULL means the argument was not written; if a variable name is shown, look up the value of that variable.
+  - Check EM and inference in the code, and the gsynth version used at the time.
+  - Re-run with EM = FALSE (GSC) and compare standard errors and significance.
+fix: Upgrade to 1.3.1 or later, which warns about this combination and switches to the nonparametric bootstrap. According to the software author, restoring the missing step alone does not guarantee valid inference.
+evidence:
+  level: rerun           # published studies were re-run
+  summary: A reanalysis of 3 APSR papers. With the missing step restored, most findings lose significance, while the main finding of one paper holds; after switching to GSC, all findings lose significance. The software author acknowledges the implementation error but disputes the interpretation of one result.
+  caveat: All 3 papers come from one journal, so the share of affected studies overall cannot be inferred.
+sources:
+  - {what: reanalysis paper, url: "https://arxiv.org/pdf/2606.18113"}
+  - {what: response by the software author, url: "https://yiqingxu.org/public/gsynth-note.pdf"}
+  - {what: "source code (defaults checked in 1.2.1, 1.3.0 and 1.3.1)", url: "https://github.com/xuyiqing/gsynth"}
+detect:
+  rule: r_call
+  function: gsynth
+  namespaces: [gsynth]
+  all:
+    - {arg: EM, is: ["TRUE", "T"]}
+    - {arg: inference, is: ['"parametric"', '"para"'], if_missing: match_if_version, version: "==1.3.0"}

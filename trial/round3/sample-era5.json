@@ -1,0 +1,410 @@
+[
+ [
+  "25540271",
+  "2026-12-22",
+  "MonitorEO",
+  "seen earlier"
+ ],
+ [
+  "25536741",
+  "2026-12-22",
+  "Monthly temperature averaging can reverse projected changes in thermal suitabili",
+  "seen earlier"
+ ],
+ [
+  "25526228",
+  "2026-12-22",
+  "Code for: Spatial and Seasonal Variability in the Dispersal of Microplastics and",
+  "seen earlier"
+ ],
+ [
+  "19944679",
+  "2026-12-22",
+  "OGGM/oggm: v1.6.3",
+  "seen earlier"
+ ],
+ [
+  "25520632",
+  "2026-12-22",
+  "RegioInvest Wind: replication code for spatially differentiated renewable subsid",
+  "seen earlier"
+ ],
+ [
+  "23352920",
+  "2026-12-22",
+  "compound-heat-drought v1.1.2: code for a global record of compound heatwave and ",
+  "seen earlier"
+ ],
+ [
+  "25510096",
+  "2026-12-22",
+  "Analysis code: Who diversifies, and does it help? Livelihood diversification and",
+  "seen earlier"
+ ],
+ [
+  "25507923",
+  "2026-12-21",
+  "Code and Analysis for: Comparing Stationary and Non-Stationary Soil Moisture Con",
+  "seen earlier"
+ ],
+ [
+  "25503576",
+  "2026-12-21",
+  "climdata",
+  "seen earlier"
+ ],
+ [
+  "25488619",
+  "2026-12-20",
+  "Feather v1.0: a lightweight climate model evaluation framework",
+  "seen earlier"
+ ],
+ [
+  "25488012",
+  "2026-12-21",
+  "TIERRA -TERM v3 ISO 52016 - ISO 13786",
+  "seen earlier"
+ ],
+ [
+  "25457158",
+  "2026-12-20",
+  "Code and derived results for: Sportlov is losing its snow – changing residential",
+  "seen earlier"
+ ],
+ [
+  "25435189",
+  "2026-12-20",
+  "Reproducibility archive for: A reanalysis-based diagnostic of moisture-source as",
+  "seen earlier"
+ ],
+ [
+  "25406986",
+  "2026-12-19",
+  "All-Cause Mortality and Disease Burden Attributable to High Temperature in Gulf ",
+  "seen earlier"
+ ],
+ [
+  "25395434",
+  "2026-12-18",
+  "Reproducibility Materials for Hydrometeorological Quality Control and Multi-Leve",
+  "seen earlier"
+ ],
+ [
+  "25381234",
+  "2026-12-18",
+  "BAMBA v0.3.1 – Block-Adaptive Model Bias Adjustment for climate simulations with",
+  "seen earlier"
+ ],
+ [
+  "25329770",
+  "2026-12-17",
+  "Half-precision inference of AI weather prediction models: code",
+  "seen earlier"
+ ],
+ [
+  "25377448",
+  "2026-12-18",
+  "Andean Glacierized Catchment (Andean-GC) dataset",
+  "seen earlier"
+ ],
+ [
+  "25372505",
+  "2026-12-18",
+  "ERA × Carob data-to-model pipeline and schema documentation",
+  "seen earlier"
+ ],
+ [
+  "25283587",
+  "2026-12-16",
+  "RAT_EOS_PC: scripts de Python para la modelización y predicción de la peligrosid",
+  "seen earlier"
+ ],
+ [
+  "25339067",
+  "2026-12-17",
+  "port-storm: AIS-based estimates of hurricane impacts on U.S. port traffic, CO2 a",
+  "seen earlier"
+ ],
+ [
+  "25284863",
+  "2026-12-16",
+  "RAT_EOS_PC: Scripts de Python para la predicción probabilística de caudales y la",
+  "seen earlier"
+ ],
+ [
+  "24323625",
+  "2026-11-17",
+  "Target-dependent Uncertainty Analysis in Air-Sea Heat Flux Predictions using a C",
+  "seen earlier"
+ ],
+ [
+  "25316135",
+  "2026-12-17",
+  "Street-level heat on wheelchair journeys to hospitals in 46 Asian capitals: code",
+  "seen earlier"
+ ],
+ [
+  "25091775",
+  "2026-12-12",
+  "Code and data for \"Perturbation Response of Machine-Learned Tropical Cyclone Int",
+  "seen earlier"
+ ],
+ [
+  "25304954",
+  "2026-12-16",
+  "Code, derived data and results: validation of ERA5-Land daily precipitation and ",
+  "seen earlier"
+ ],
+ [
+  "25304765",
+  "2026-12-16",
+  "Analysis code for \"Atmospheric controls and predictability of rainy-season timin",
+  "seen earlier"
+ ],
+ [
+  "25273031",
+  "2026-12-16",
+  "Galaxy tools for downloading Copernicus data for the AquaINFRA Marine Modeling S",
+  "seen earlier"
+ ],
+ [
+  "25276923",
+  "2026-12-16",
+  "Sound quality analysis of virtual aircraft prototypes: auralization framework",
+  "seen earlier"
+ ],
+ [
+  "25274462",
+  "2026-12-16",
+  "Sowing Decision Support System for Smallholder Farmers in Kenya",
+  "seen earlier"
+ ],
+ [
+  "25231436",
+  "2026-12-15",
+  "Analysis Code and Summary Data for \"Evolution From Meteorological Drought to Com",
+  "seen earlier"
+ ],
+ [
+  "25236962",
+  "2026-12-15",
+  "The AquaINFRA Marine Modeling System",
+  "seen earlier"
+ ],
+ [
+  "25238493",
+  "2026-12-15",
+  "A flight-first approach for contrail detection using ground-based cameras",
+  "INCLUDED"
+ ],
+ [
+  "25230631",
+  "2026-12-15",
+  "RAT_EOS_PC: Scripts Python para el análisis y la cartografía de anomalías meteor",
+  "seen earlier"
+ ],
+ [
+  "25234215",
+  "2026-12-15",
+  "ClimaNet",
+  "INCLUDED"
+ ],
+ [
+  "25197212",
+  "2026-12-14",
+  "Leakage-aware WEELM benchmark: Code for forecasting solar irradiance and air tem",
+  "no single small zip"
+ ],
+ [
+  "25165637",
+  "2026-12-13",
+  "Python Workflows for Regional and Seasonal Responses of Radio Refractivity to St",
+  "INCLUDED"
+ ],
+ [
+  "25165604",
+  "2026-12-13",
+  "Analysis Code for: Low-Level Moisture Is the Common Precursor of New York City F",
+  "no single small zip"
+ ],
+ [
+  "25136020",
+  "2026-12-12",
+  "coast-forecast: hybrid ocean-atmosphere ConvLSTM for probabilistic coastal rainf",
+  "INCLUDED"
+ ],
+ [
+  "25116593",
+  "2026-12-12",
+  "AQIC-COVID19: code and processed data for \"Separating the Holiday from the Lockd",
+  "no single small zip"
+ ],
+ [
+  "25113990",
+  "2026-12-12",
+  "Regional temperature field simulation: code and numerical evidence for ASCMO-202",
+  "no single small zip"
+ ],
+ [
+  "25108488",
+  "2026-12-12",
+  "HICCUP: Hindcast Initial Condition Creation Utility/Processor",
+  "no single small zip"
+ ],
+ [
+  "25106846",
+  "2026-12-11",
+  "Statistical Downscaling of CMIP6 Using Quantile Delta Mapping",
+  "INCLUDED"
+ ],
+ [
+  "25102065",
+  "2026-12-11",
+  "Code and data for: Tourism closures did not detectably reduce nearshore turbidit",
+  "INCLUDED"
+ ],
+ [
+  "25085534",
+  "2026-12-11",
+  "PyDipa/DroughtScan: DroughtScan v4.1.0.",
+  "no single small zip"
+ ],
+ [
+  "25058723",
+  "2026-12-11",
+  "Code for: Tropopause folds in ERA5 and MERRA-2: a 45-year comparison of climatol",
+  "no single small zip"
+ ],
+ [
+  "25078416",
+  "2026-12-11",
+  "cloud-censored-benchmarks: the coordination ladder, analysis plans, code and res",
+  "INCLUDED"
+ ],
+ [
+  "24483677",
+  "2026-11-24",
+  "Code and data for: Measuring Precipitable Water Vapor through Dual-Band GPS at R",
+  "no single small zip"
+ ],
+ [
+  "25063558",
+  "2026-12-10",
+  "aalwang/MIZ_ERA5_Project: Release - 1.1",
+  "INCLUDED"
+ ],
+ [
+  "25047715",
+  "2026-12-10",
+  "idm-oxford/climate-epidemics: v0.7.0",
+  "INCLUDED"
+ ],
+ [
+  "25024737",
+  "2026-12-09",
+  "nrt-storyline-forcing",
+  "target not used in code"
+ ],
+ [
+  "25016147",
+  "2026-12-09",
+  "AR-DATT: Atmospheric River Detection and Tracking Tool",
+  "INCLUDED"
+ ],
+ [
+  "25001029",
+  "2026-12-09",
+  "Matched-trough test of rain-bearing troughs over Southwest Asia: code, record of",
+  "no single small zip"
+ ],
+ [
+  "24949591",
+  "2026-12-07",
+  "Code and data for: How input data products shape uncertainty in modeled carbon u",
+  "no single small zip"
+ ],
+ [
+  "20650181",
+  "2026-12-07",
+  "A year of contrails over the Americas: observation trends and limits to flight a",
+  "no single small zip"
+ ],
+ [
+  "24916406",
+  "2026-12-07",
+  "line-rating-crc: Code and aggregate results",
+  "INCLUDED"
+ ],
+ [
+  "24874283",
+  "2026-12-05",
+  "Code for: Increasingly extreme tropical cyclone intensification in the eastern N",
+  "no single small zip"
+ ],
+ [
+  "24862886",
+  "2026-12-05",
+  "aerosol-error-vs-dust-day-detection-iraq: analysis code for verifying day-ahead ",
+  "INCLUDED"
+ ],
+ [
+  "24837138",
+  "2026-12-04",
+  "Code for: Sustained heating of the land surface as hot-dry events persist",
+  "INCLUDED"
+ ],
+ [
+  "24819984",
+  "2026-12-04",
+  "alfcrisci/rClimateIndex: RclimateIndex",
+  "INCLUDED"
+ ],
+ [
+  "24781968",
+  "2026-12-03",
+  "Heat waves amplify the night-time surface urban heat island of the world's megac",
+  "INCLUDED"
+ ],
+ [
+  "24768655",
+  "2026-12-03",
+  "ExergiaLab: Polyglot Global Energy Security, Carnot Exergy MRIO, Hourly ERA5 Dis",
+  "INCLUDED"
+ ],
+ [
+  "24765028",
+  "2026-12-03",
+  "DDU-Romania: Dirofilarial Development Units (DDU) pipeline and outputs for Roman",
+  "INCLUDED"
+ ],
+ [
+  "24764391",
+  "2026-12-03",
+  "Code for: No Enhancement of Rogue Wave Heights in Crossing Seas: A Field Test in",
+  "INCLUDED"
+ ],
+ [
+  "24763277",
+  "2026-12-02",
+  "EGWR v1.1 — analysis and figure code",
+  "INCLUDED"
+ ],
+ [
+  "24762549",
+  "2026-12-02",
+  "OceanDiff Pretrained Checkpoints: Two-Stage CorrDiff Downscaling of ERA5 for the",
+  "no single small zip"
+ ],
+ [
+  "24760090",
+  "2026-12-02",
+  "How uneven satellite retrieval availability shapes settlement contrasts and long",
+  "seen earlier"
+ ],
+ [
+  "24755141",
+  "2026-12-02",
+  "ATLASFlor/ATLAS-1.0: ATLAS v1.1",
+  "INCLUDED"
+ ]
+]

@@ -1,0 +1,568 @@
+{
+ "deseq2/10203717": [],
+ "deseq2/13851104": [],
+ "deseq2/15582541": [],
+ "deseq2/18851786": [],
+ "deseq2/20108427": [],
+ "deseq2/20500522": [],
+ "deseq2/23927597": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/23927597/miller-jensen-lab-il4-transient-macrophage-program-90f7651/scripts/03_amplitude_regression.R",
+   "line": 60,
+   "version": "1.44.0",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/23930206": [],
+ "deseq2/24086175": [],
+ "deseq2/24183716": [],
+ "deseq2/24210478": [],
+ "deseq2/24238646": [],
+ "deseq2/24245151": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24245151/asiniyeh-crc-stage-composition-d8ddc39/R/04_de_tcga.R",
+   "line": 66,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/24490296": [],
+ "deseq2/24539453": [],
+ "deseq2/24541264": [],
+ "deseq2/24545249": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24545249/codingGrassLab-reads-to-results-d1abed0/analysis/break.R",
+   "line": 83,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24545249/codingGrassLab-reads-to-results-d1abed0/analysis/run.R",
+   "line": 80,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/24561223": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24561223/TilakSharma07-rnaseq-de-GSE60450-0817de1/R/02_de.R",
+   "line": 36,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/24651799": [],
+ "deseq2/24668676": [],
+ "deseq2/24909360": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 179,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 180,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 181,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 182,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 183,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 252,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 283,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 284,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 285,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 324,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 325,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 364,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 365,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 409,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 447,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 448,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 449,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 450,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24909360/dryschlab-tricflap-rnaseq-2935e96/scripts/salmon/legacy/03_deseq2_scenarios.R",
+   "line": 451,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/25095364": [],
+ "deseq2/25125155": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/25125155/01_bulk_transcriptome/02_deseq2.R",
+   "line": 69,
+   "version": "未知",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/25156084": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/25156084/KmBioChemo-RNAmel-57c6c59/R/analysis_de.R",
+   "line": 139,
+   "version": "1.50.2",
+   "note": "没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/25156084/KmBioChemo-RNAmel-57c6c59/R/analysis_de.R",
+   "line": 149,
+   "version": "1.50.2",
+   "note": "参数是变量，需人工查看；没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/25156084/KmBioChemo-RNAmel-57c6c59/R/analysis_de.R",
+   "line": 239,
+   "version": "1.50.2",
+   "note": "参数是变量，需人工查看；没有自动读到重复数",
+   "unlikely": false,
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/25205738": [],
+ "deseq2/25249020": [],
+ "deseq2/25305426": [],
+ "deseq2/25335099": [],
+ "deseq2/25446780": [],
+ "deseq2/25477954": [],
+ "deseq2/25481976": [],
+ "deseq2/25500034": [],
+ "deseq2/35123": [],
+ "deseq2/4897745": [],
+ "deseq2/5095704": [],
+ "deseq2/5102949": [],
+ "deseq2/6477918": [],
+ "deseq2/6979653": [],
+ "deseq2/8099825": [],
+ "deseq2/8354341": [],
+ "torch/3395687": [],
+ "torch/3490959": [],
+ "torch/3538912": [],
+ "torch/3549721": [],
+ "torch/3550830": [],
+ "torch/3579627": [],
+ "torch/3605202": [],
+ "torch/3727466": [],
+ "torch/3761730": [],
+ "torch/3837211": [],
+ "torch/3838620": [
+  {
+   "id": "pytorch-numpy-worker-seed",
+   "title": "PyTorch 多进程加载数据时 NumPy 随机数重复",
+   "file": "torch/3838620/Nikronic-ObjectNet-3fbe9f5/dataset.py",
+   "line": 73,
+   "version": "未知",
+   "note": "DataLoader 位于 test.py:100",
+   "unlikely": false,
+   "data_condition": "与数据无关。需要以 fork 方式启动进程，这是 Linux 的常见情形。",
+   "self_check": [
+    "打印每个 worker 前几个样本的随机数，看是否相同。"
+   ],
+   "evidence": "prevalence"
+  }
+ ],
+ "torch/3880848": [],
+ "torch/3894625": [],
+ "torch/3902941": [],
+ "torch/3983555": [],
+ "torch/4011695": [],
+ "torch/4122462": [],
+ "torch/4132522": [],
+ "torch/4383283": [],
+ "torch/4405020": [],
+ "era5/24755141": [],
+ "era5/24763277": [],
+ "era5/24764391": [],
+ "era5/24765028": [],
+ "era5/24768655": [],
+ "era5/24781968": [],
+ "era5/24819984": [],
+ "era5/24837138": [],
+ "era5/24862886": [
+  {
+   "id": "era5-stratosphere-2000-2006",
+   "title": "ERA5 在 2000–2006 年平流层下部偏冷",
+   "file": "era5/24862886/shahoismael-aerosol-error-vs-dust-day-detection-iraq-ca821ec/datasets/2_era5/era5_pressure.py",
+   "line": 57,
+   "version": "未知",
+   "note": "请求内容由变量传入，年份和气压层需人工查看",
+   "unlikely": false,
+   "data_condition": "主要是平流层下部和对流层顶附近的温度，也涉及平流层湿度和臭氧。对流层中下部差别很小。",
+   "self_check": [
+    "确认研究的年份和气压层是否与受影响范围重叠。",
+    "用 ERA5.1 替换 2000–2006 年数据，重算趋势。"
+   ],
+   "evidence": "official"
+  }
+ ],
+ "era5/24916406": [],
+ "era5/25016147": [],
+ "era5/25047715": [],
+ "era5/25063558": [],
+ "era5/25078416": [],
+ "era5/25102065": [],
+ "era5/25106846": [],
+ "era5/25136020": [],
+ "era5/25165637": [],
+ "era5/25234215": [],
+ "era5/25238493": []
+}

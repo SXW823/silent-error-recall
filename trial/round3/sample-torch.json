@@ -1,0 +1,884 @@
+[
+ [
+  "8069445",
+  "2021-05-01",
+  "mpctoolbox - Tools for model predictive control using casadi",
+  "seen earlier"
+ ],
+ [
+  "7925667",
+  "2020-11-11",
+  "Detoxify",
+  "seen earlier"
+ ],
+ [
+  "7821601",
+  "2021-01-16",
+  "PIQA v1.1.0",
+  "seen earlier"
+ ],
+ [
+  "7821591",
+  "2021-01-16",
+  "SPIQ v0.0.2-beta",
+  "seen earlier"
+ ],
+ [
+  "7391177",
+  "2020-10-01",
+  "Transformers: State-of-the-Art Natural Language Processing",
+  "seen earlier"
+ ],
+ [
+  "7093550",
+  "2021-10-04",
+  "CYCLEGAN Model for Mammogram Low-to-High Breast Density Translation (Trained on ",
+  "seen earlier"
+ ],
+ [
+  "7031735",
+  "2021-08-12",
+  "DCGAN Model for Mammogram Calcification Region of Interest Generation (Trained o",
+  "seen earlier"
+ ],
+ [
+  "6846270",
+  "2020-05-11",
+  "Holocron",
+  "seen earlier"
+ ],
+ [
+  "6647242",
+  "2021-08-12",
+  "DCGAN Model for Mammogram Mass Region of Interest Generation (Trained on OPTIMAM",
+  "seen earlier"
+ ],
+ [
+  "6408478",
+  "2021-10-01",
+  "ProLoaF: v0.2.2",
+  "seen earlier"
+ ],
+ [
+  "5803576",
+  "2021-12-24",
+  "yalaudah/facies_classification_benchmark: v1.3 Bug fixes",
+  "seen earlier"
+ ],
+ [
+  "5775298",
+  "2021-12-13",
+  "snu-mllab/preemptive-robustification: First release",
+  "seen earlier"
+ ],
+ [
+  "5770244",
+  "2021-12-09",
+  "flowTorch - a Python library for analysis and reduced order modeling of fluid fl",
+  "seen earlier"
+ ],
+ [
+  "5746474",
+  "2021-12-01",
+  "Farabio: Deep learning for biomedical imaging",
+  "seen earlier"
+ ],
+ [
+  "5718950",
+  "2021-11-22",
+  "SAHI: A lightweight vision library for performing large scale object detection a",
+  "seen earlier"
+ ],
+ [
+  "5716565",
+  "2021-11-21",
+  "snu-mllab/EDAC: First release",
+  "seen earlier"
+ ],
+ [
+  "5701405",
+  "2021-11-14",
+  "ultralytics/yolov3: v9.6.0 - YOLOv5 v6.0 release compatibility update for YOLOv3",
+  "seen earlier"
+ ],
+ [
+  "5641427",
+  "2021-11-03",
+  "ritchieng/eigenvectors-from-eigenvalues: Stable Non-optimized PyTorch Eigenvecto",
+  "seen earlier"
+ ],
+ [
+  "5630282",
+  "2020-01-11",
+  "torch-optimizer -- collection of optimization algorithms for PyTorch.",
+  "seen earlier"
+ ],
+ [
+  "5607491",
+  "2021-10-28",
+  "dionhaefner/pyhpc-benchmarks: v3.0",
+  "seen earlier"
+ ],
+ [
+  "5604902",
+  "2021-10-27",
+  "Expressive Aliens - Laban Effort Factors for Non-Anthropomorphic Morphologies",
+  "seen earlier"
+ ],
+ [
+  "5575758",
+  "2021-10-18",
+  "TorchGAN: A Flexible Framework for GAN Training and Evaluation",
+  "seen earlier"
+ ],
+ [
+  "5571161",
+  "2021-10-15",
+  "keonlee9420/Daft-Exprt: v1.0.1",
+  "seen earlier"
+ ],
+ [
+  "5569573",
+  "2021-10-07",
+  "BezierGAN - Synthetic breast mass ROI generator using arbitrary Bezier curves",
+  "seen earlier"
+ ],
+ [
+  "5560134",
+  "2021-10-10",
+  "Torch Time Stretch",
+  "seen earlier"
+ ],
+ [
+  "5558033",
+  "2021-10-08",
+  "GageDeZoort/interaction_network_paper: Interaction Networks for GNN-based Partic",
+  "seen earlier"
+ ],
+ [
+  "5557245",
+  "2021-09-10",
+  "pykale",
+  "seen earlier"
+ ],
+ [
+  "5555737",
+  "2021-08-05",
+  "Torch Pitch Shift",
+  "seen earlier"
+ ],
+ [
+  "5551061",
+  "2021-10-05",
+  "Pre-trained Pytorch Models used for IEEE Signal Processing Letters paper titled ",
+  "seen earlier"
+ ],
+ [
+  "5539915",
+  "2021-09-29",
+  "MBARI Monterey Bay Benthic Object Detector",
+  "seen earlier"
+ ],
+ [
+  "5534091",
+  "2021-06-16",
+  "Implementation of Scaled-YOLOv4 using PyTorch framework",
+  "seen earlier"
+ ],
+ [
+  "5507397",
+  "2021-09-16",
+  "MicroAI",
+  "seen earlier"
+ ],
+ [
+  "5511266",
+  "2021-09-16",
+  "sagieppel/Molecular-Dynamic-With-Pytorch: 1.0",
+  "seen earlier"
+ ],
+ [
+  "5511252",
+  "2021-09-16",
+  "sagieppel/Fully-convolutional-neural-network-FCN-for-semantic-segmentation-with-",
+  "seen earlier"
+ ],
+ [
+  "5509648",
+  "2021-09-15",
+  "pytorch models for speaker_verfication",
+  "seen earlier"
+ ],
+ [
+  "5459885",
+  "2021-09-05",
+  "laszukdawid/ai-traineree: Dummy: DOI creation trigger",
+  "seen earlier"
+ ],
+ [
+  "5425727",
+  "2021-09-03",
+  "DeepZipper: Code and Simulation Inputs",
+  "seen earlier"
+ ],
+ [
+  "5224947",
+  "2021-08-19",
+  "fatyanosa/PyTorch-Lightning-for-Text-Classification:",
+  "seen earlier"
+ ],
+ [
+  "5195695",
+  "2021-08-13",
+  "torchquad: Numerical Integration in Arbitrary Dimensions with PyTorch",
+  "seen earlier"
+ ],
+ [
+  "5176243",
+  "2021-08-10",
+  "gradients",
+  "seen earlier"
+ ],
+ [
+  "5164796",
+  "2021-08-05",
+  "Models trained with fastai using pictures taken in the French Jura mountains",
+  "seen earlier"
+ ],
+ [
+  "5137544",
+  "2021-07-26",
+  "braindotai/Watermark-Removal-Pytorch: First release",
+  "seen earlier"
+ ],
+ [
+  "5076306",
+  "2021-07-22",
+  "Learning the structure of wind: A PyTorch implementation of the deep rapid disto",
+  "seen earlier"
+ ],
+ [
+  "5121023",
+  "2021-07-22",
+  "hari-sikchi/AWAC:  AWAC implementation in pytorch",
+  "seen earlier"
+ ],
+ [
+  "5111686",
+  "2021-07-17",
+  "keonlee9420/FastPitchFormant: First Release",
+  "seen earlier"
+ ],
+ [
+  "5090317",
+  "2021-07-11",
+  "zfbi/rgtNet: Deep learning for simultaneously interpreting 3D seismic horizons a",
+  "seen earlier"
+ ],
+ [
+  "5081957",
+  "2021-07-08",
+  "Quantum Machine Learning for Jet Tagging at the LHCb experiment",
+  "seen earlier"
+ ],
+ [
+  "5079802",
+  "2021-07-07",
+  "Tonic: event-based datasets and transformations.",
+  "seen earlier"
+ ],
+ [
+  "5068733",
+  "2021-07-04",
+  "toshas/torch-householder: v1.0.1",
+  "seen earlier"
+ ],
+ [
+  "5039618",
+  "2021-06-29",
+  "jiaxiang-cheng/PyTorch-PDQN-for-DT-ACS: PDQN for DT-ACS",
+  "seen earlier"
+ ],
+ [
+  "5039616",
+  "2021-06-29",
+  "jiaxiang-cheng/PyTorch-LSTM-for-RUL-Prediction: LSTM for RUL Prediction",
+  "seen earlier"
+ ],
+ [
+  "5037173",
+  "2021-06-28",
+  "tracktech: Real-time tracking of subjects and objects on multiple cameras",
+  "seen earlier"
+ ],
+ [
+  "5036285",
+  "2021-06-28",
+  "jiaxiang-cheng/PyTorch-Transformer-for-RUL-Prediction: Transformer for RUL Predi",
+  "seen earlier"
+ ],
+ [
+  "5036278",
+  "2021-06-28",
+  "jiaxiang-cheng/PyTorch-CNN-for-RUL-Prediction: CNN for RUL Prediction",
+  "seen earlier"
+ ],
+ [
+  "5017068",
+  "2021-06-23",
+  "keonlee9420/Soft-DTW-Loss: First Release",
+  "seen earlier"
+ ],
+ [
+  "5006864",
+  "2021-06-21",
+  "ESPnet2 pretrained model, roshansh-cmu/swbd_asr_train_asr_conformer_fbank_pitch_",
+  "seen earlier"
+ ],
+ [
+  "4973906",
+  "2021-06-09",
+  "RViMLab/oflibpytorch: Oflibpytorch 1.0.0",
+  "seen earlier"
+ ],
+ [
+  "4957403",
+  "2021-06-15",
+  "keonlee9420/Deep-Learning-TTS-Template: First Release",
+  "seen earlier"
+ ],
+ [
+  "4915843",
+  "2021-06-09",
+  "train-CLIP",
+  "seen earlier"
+ ],
+ [
+  "4900421",
+  "2021-06-04",
+  "keonlee9420/DiffSinger: First Release",
+  "seen earlier"
+ ],
+ [
+  "4896303",
+  "2021-06-03",
+  "PROCAT Set-to-Sequence Model",
+  "seen earlier"
+ ],
+ [
+  "4895203",
+  "2021-06-02",
+  "gpauloski/BERT-PyTorch: v0.0.1",
+  "seen earlier"
+ ],
+ [
+  "4840598",
+  "2021-05-28",
+  "pyCP_APR",
+  "seen earlier"
+ ],
+ [
+  "4792496",
+  "2021-05-24",
+  "MLPerf Inference quantized BERT PyTorch model on SQuAD v1.1 dataset",
+  "seen earlier"
+ ],
+ [
+  "4792231",
+  "2021-05-25",
+  "mariogeiger/gradientflow:",
+  "seen earlier"
+ ],
+ [
+  "4782563",
+  "2021-05-23",
+  "farhad-dalirani/PytorchRevelio: PytorchRevelio-V1.1.0",
+  "seen earlier"
+ ],
+ [
+  "4767457",
+  "2021-05-17",
+  "suwhoanlim/Korean-FastSpeech2-Pytorch: Korean-FastSpeech2-Pytorch_SWL2021",
+  "seen earlier"
+ ],
+ [
+  "4765512",
+  "2021-05-16",
+  "keonlee9420/Parallel-Tacotron2: First Release",
+  "seen earlier"
+ ],
+ [
+  "4764567",
+  "2021-05-15",
+  "keonlee9420/tacotron2_MMI: First Release",
+  "seen earlier"
+ ],
+ [
+  "4764564",
+  "2021-05-15",
+  "keonlee9420/Stepwise_Monotonic_Multihead_Attention: First Release",
+  "seen earlier"
+ ],
+ [
+  "4764560",
+  "2021-05-15",
+  "keonlee9420/Robust_Fine_Grained_Prosody_Control: First Release",
+  "seen earlier"
+ ],
+ [
+  "4764554",
+  "2021-05-15",
+  "keonlee9420/Expressive-FastSpeech2: First Release",
+  "seen earlier"
+ ],
+ [
+  "4764357",
+  "2021-05-15",
+  "fedetask/ACER-torch: First release",
+  "seen earlier"
+ ],
+ [
+  "4764100",
+  "2021-05-15",
+  "Bluefog-Lib/bluefog: v0.3.0",
+  "seen earlier"
+ ],
+ [
+  "4733643",
+  "2021-05-03",
+  "aksg87/adpkd-segmentation-pytorch: ADPKD Segmentation models v1.0",
+  "seen earlier"
+ ],
+ [
+  "4731175",
+  "2021-05-01",
+  "rwightman/efficientdet-pytorch: AdvProp-AA Models",
+  "seen earlier"
+ ],
+ [
+  "4729800",
+  "2021-04-30",
+  "nicolas-chaulet/torch-points3d: v 1.3.0",
+  "seen earlier"
+ ],
+ [
+  "4718519",
+  "2021-04-25",
+  "atotev/AMNet:",
+  "seen earlier"
+ ],
+ [
+  "4716863",
+  "2021-04-24",
+  "prateekstark/training-binary-neural-network: training-binary-neural-network-v1.0",
+  "seen earlier"
+ ],
+ [
+  "4709686",
+  "2020-12-15",
+  "Designing convolutional neural network pipeline for near-fault earthquake catalo",
+  "seen earlier"
+ ],
+ [
+  "4686025",
+  "2021-04-13",
+  "damiaanr/fact-ai: Reproduction of (Plumb et al., 2020)",
+  "seen earlier"
+ ],
+ [
+  "4661601",
+  "2021-04-03",
+  "ChenghaoMou/pytorch-pQRNN: Add DOI",
+  "seen earlier"
+ ],
+ [
+  "4641983",
+  "2021-03-27",
+  "aber-wgr/OODISH: Anonymised Version",
+  "seen earlier"
+ ],
+ [
+  "4639109",
+  "2021-03-26",
+  "NGoetz/TorchPS:-v1.0.1",
+  "seen earlier"
+ ],
+ [
+  "4632236",
+  "2021-03-23",
+  "DSXplore: Optimizing Convolutional Neural Networks via Sliding-Channel Convoluti",
+  "seen earlier"
+ ],
+ [
+  "4610087",
+  "2021-03-17",
+  "slimgroup/Devito4PyTorch: Initial release",
+  "seen earlier"
+ ],
+ [
+  "4607252",
+  "2021-03-16",
+  "nicolas-chaulet/torch-points-kernels: 0.7.0",
+  "seen earlier"
+ ],
+ [
+  "4569502",
+  "2021-03-01",
+  "tteepe/CenterNet-pytorch-lightning: Ready for training?",
+  "seen earlier"
+ ],
+ [
+  "4486795",
+  "2021-02-01",
+  "mlech26l/keras-ncp: Experimental PyTorch binding added",
+  "seen earlier"
+ ],
+ [
+  "4486327",
+  "2021-02-01",
+  "sthalles/SimCLR: Pytorch SimCLR",
+  "seen earlier"
+ ],
+ [
+  "4482793",
+  "2021-01-30",
+  "talipucar/PyFlow_DomainTranslation: First release of my pytorch implementation f",
+  "seen earlier"
+ ],
+ [
+  "4478655",
+  "2021-01-29",
+  "PyTorch Image Quality (PIQ)",
+  "seen earlier"
+ ],
+ [
+  "4452730",
+  "2021-01-22",
+  "Replication of SOAR: A Synthesis Approach for Data Science API Refactoring",
+  "seen earlier"
+ ],
+ [
+  "4449087",
+  "2021-01-19",
+  "fangwei123456/spikingjelly latest",
+  "seen earlier"
+ ],
+ [
+  "4445479",
+  "2021-01-17",
+  "shaomx/PyTorch-Tutorial: test",
+  "seen earlier"
+ ],
+ [
+  "4435063",
+  "2021-01-12",
+  "ryoherisson/torch-classifier: v1.0.0.2",
+  "seen earlier"
+ ],
+ [
+  "4429503",
+  "2021-01-09",
+  "anilsathyan7/pytorch-image-classification: First release of pytorch image classi",
+  "seen earlier"
+ ],
+ [
+  "4422500",
+  "2021-01-07",
+  "Mohammad-Abdul-Hadi/What-Do-Developers-Discuss-On-Pytorch-Discussion-Forum: Anal",
+  "seen earlier"
+ ],
+ [
+  "4422025",
+  "2021-01-06",
+  "Norse -  A deep learning library for spiking neural networks",
+  "seen earlier"
+ ],
+ [
+  "4421270",
+  "2021-01-06",
+  "PyTorch-ImageClassifier",
+  "no single small zip"
+ ],
+ [
+  "4405020",
+  "2020-12-31",
+  "nocotan/born_again_neuralnet: First Release",
+  "INCLUDED"
+ ],
+ [
+  "4404867",
+  "2020-12-31",
+  "nocotan/pytorch-lightning-gans: First Release",
+  "same owner"
+ ],
+ [
+  "4383283",
+  "2020-12-21",
+  "ahoarfrost/fastBio: initial release",
+  "INCLUDED"
+ ],
+ [
+  "4307989",
+  "2020-12-05",
+  "thiippal/AI2D-RST: An updated version of the AI2D-RST dataset",
+  "no single small zip"
+ ],
+ [
+  "4296287",
+  "2020-11-29",
+  "nflows: normalizing flows in PyTorch",
+  "target not used in code"
+ ],
+ [
+  "4293857",
+  "2020-09-09",
+  "NN models produced by cbjuan/tokenizers-neural-nets-2020-paper: v1.0",
+  "no single small zip"
+ ],
+ [
+  "4291135",
+  "2020-11-25",
+  "Synthesizing Controversial Stimuli (a tutorial with PyTorch)",
+  "no single small zip"
+ ],
+ [
+  "4279715",
+  "2020-11-18",
+  "gperezs/StarcNet: StarcNet",
+  "no single small zip"
+ ],
+ [
+  "4273220",
+  "2020-11-14",
+  "factorized pGENMi (fw-pGENMi)",
+  "no single small zip"
+ ],
+ [
+  "4133793",
+  "2020-10-26",
+  "ROOST - Representation Learning from Stoichiometry",
+  "no single small zip"
+ ],
+ [
+  "4132522",
+  "2020-10-26",
+  "Machine Learning for Distributed Acoustic Sensing data (MLDAS)",
+  "INCLUDED"
+ ],
+ [
+  "4122462",
+  "2020-10-23",
+  "Example Application for a Patch-Based Segmentation of Potential Emergency Landin",
+  "INCLUDED"
+ ],
+ [
+  "4116296",
+  "2020-10-21",
+  "gevaertlab/metalearning_survival: First release of the meta-learning survival so",
+  "target not used in code"
+ ],
+ [
+  "4099370",
+  "2020-10-17",
+  "alisiahkoohi/conv-scaling: Release for zenodo",
+  "seen earlier"
+ ],
+ [
+  "4072941",
+  "2020-10-08",
+  "Pix2Prof pytorch model",
+  "no single small zip"
+ ],
+ [
+  "4011695",
+  "2020-09-02",
+  "wolfapple/traffic-sign-recognition: First Release",
+  "INCLUDED"
+ ],
+ [
+  "3997293",
+  "2020-08-24",
+  "deniederhut/niacin: Includes compatibility classes for PyTorch",
+  "target not used in code"
+ ],
+ [
+  "3983555",
+  "2020-08-13",
+  "DeezyMatch",
+  "INCLUDED"
+ ],
+ [
+  "3902941",
+  "2020-06-22",
+  "dalmia/siren",
+  "INCLUDED"
+ ],
+ [
+  "3894625",
+  "2020-06-15",
+  "RichJackson/pytorch-transformers: supporting ablation paper v3",
+  "INCLUDED"
+ ],
+ [
+  "3889163",
+  "2020-06-11",
+  "hal-cgp: Cartesian genetic programming in pure Python.",
+  "no single small zip"
+ ],
+ [
+  "3880848",
+  "2020-06-06",
+  "Z-Zheng/SimpleCV: new released",
+  "INCLUDED"
+ ],
+ [
+  "3860669",
+  "2020-05-27",
+  "sparsemax-pytorch",
+  "target not used in code"
+ ],
+ [
+  "3838620",
+  "2020-05-21",
+  "Nikronic/ObjectNet: DOI Release",
+  "INCLUDED"
+ ],
+ [
+  "3837211",
+  "2020-05-21",
+  "Jeevesh8/GHI-prediction: First Release",
+  "INCLUDED"
+ ],
+ [
+  "3761730",
+  "2020-04-22",
+  "wy1995/VasNet-Pytorch: VasNet-Pytorch",
+  "INCLUDED"
+ ],
+ [
+  "3739368",
+  "2020-04-03",
+  "IsaacCorley/pytorch-enhance: First alpha release",
+  "no single small zip"
+ ],
+ [
+  "3727466",
+  "2020-03-26",
+  "ahendriksen/msd_pytorch: v0.8.0",
+  "INCLUDED"
+ ],
+ [
+  "3724018",
+  "2019-03-28",
+  "SpyTorch",
+  "target not used in code"
+ ],
+ [
+  "3697767",
+  "2020-03-05",
+  "Code and trained model for  Computer Vision for Segmentation and Recognition of ",
+  "no single small zip"
+ ],
+ [
+  "3697931",
+  "2020-03-05",
+  "fepegar/unet: PyTorch implementation of 2D and 3D U-Net",
+  "target not used in code"
+ ],
+ [
+  "3688667",
+  "2020-02-26",
+  "GilesStrong/PyTorch_Tutorial: Initial version",
+  "target not used in code"
+ ],
+ [
+  "3676028",
+  "2020-02-18",
+  "NeuroDiffEq: A Python package for solving differential equations with neural net",
+  "no single small zip"
+ ],
+ [
+  "3628042",
+  "2020-01-19",
+  "Game of Threads: Enabling Asynchronous Poisoning Attacks",
+  "no single small zip"
+ ],
+ [
+  "3605202",
+  "2020-01-11",
+  "Continual Learning Data Former",
+  "INCLUDED"
+ ],
+ [
+  "3579627",
+  "2019-12-17",
+  "acxz/nn-utils-pytorch: Utilities for Training Neural Networks in Pytorch",
+  "INCLUDED"
+ ],
+ [
+  "3559964",
+  "2019-12-02",
+  "walcarher/PyTorch_Projects v1.0",
+  "target not used in code"
+ ],
+ [
+  "3558829",
+  "2019-12-01",
+  "GAIM: A C++ library for Genetic Algorithms and Island Models",
+  "no single small zip"
+ ],
+ [
+  "3550830",
+  "2019-11-22",
+  "fepegar/highresnet: PyTorch implementation of HighRes3DNet",
+  "INCLUDED"
+ ],
+ [
+  "3549721",
+  "2019-11-21",
+  "RasmussenLab/vamb: Vamb 2.1",
+  "INCLUDED"
+ ],
+ [
+  "3538912",
+  "2019-11-12",
+  "Code of the method presented in the paper: Drossos et al, \"Language Modelling fo",
+  "INCLUDED"
+ ],
+ [
+  "3534208",
+  "2019-11-10",
+  "A Deep Dream implementation in PyTorch",
+  "target not used in code"
+ ],
+ [
+  "3490959",
+  "2019-10-15",
+  "diogols/gtsrb-pytorch: GTSRB PyTorch",
+  "INCLUDED"
+ ],
+ [
+  "3471950",
+  "2019-10-03",
+  "fbcotter/pytorch_wavelets: Zenodo Release",
+  "target not used in code"
+ ],
+ [
+  "3464560",
+  "2019-09-29",
+  "ultralytics/petsys: Initial Release",
+  "seen earlier"
+ ],
+ [
+  "3463433",
+  "2019-09-27",
+  "ultralytics/velocity: Initial Release",
+  "seen earlier"
+ ],
+ [
+  "3395687",
+  "2019-09-06",
+  "elliothe/CVPR_2019_PNI v1.0",
+  "INCLUDED"
+ ]
+]

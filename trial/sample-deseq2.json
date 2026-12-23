@@ -1,0 +1,200 @@
+[
+ [
+  "25526370",
+  "2026-12-22",
+  "Custom analysis code for \"Protein-driven colloid-osmotic pressure controls nucle",
+  "no single small zip"
+ ],
+ [
+  "25519071",
+  "2026-12-22",
+  "Analysis code and functional assay data for: Unraveling the potential toxicity o",
+  "no single small zip"
+ ],
+ [
+  "25507072",
+  "2026-12-21",
+  "CPG_NSCLC_RNAseq: tumor RNA-seq analysis code for urinary CPG in never-smoker NS",
+  "INCLUDED"
+ ],
+ [
+  "25445794",
+  "2026-12-20",
+  "rnaseq-flow offline Singularity container bundle (v1.10.0)",
+  "no single small zip"
+ ],
+ [
+  "25390049",
+  "2026-12-18",
+  "DINAMIC QIIME2 amplicon pipeline",
+  "INCLUDED"
+ ],
+ [
+  "25278575",
+  "2026-12-16",
+  "B-less PMOS",
+  "INCLUDED"
+ ],
+ [
+  "25245688",
+  "2026-12-15",
+  "rna-seq-salmon-deseq2",
+  "no single small zip"
+ ],
+ [
+  "25231731",
+  "2026-12-15",
+  "Code and data for: Plasma physiology and whole-blood transcriptomes diverge acro",
+  "no single small zip"
+ ],
+ [
+  "25218573",
+  "2026-12-15",
+  "RNA-seq analysis code: strain-dependent responses to chronic restraint stress",
+  "INCLUDED"
+ ],
+ [
+  "25208939",
+  "2026-12-14",
+  "Analysis code: quantitative decoupling of lung parenchyma from the vasculature i",
+  "INCLUDED"
+ ],
+ [
+  "24855007",
+  "2026-12-14",
+  "Reproducible RNA-seq Analysis Workflow for Dorema aucheri-Derived Carbon Quantum",
+  "no single small zip"
+ ],
+ [
+  "25132940",
+  "2026-12-12",
+  "Complement gene expression in rat astrocyte cultures exposed to 50 or 500 nm pol",
+  "no single small zip"
+ ],
+ [
+  "25126308",
+  "2026-12-12",
+  "AdipoOdyssey",
+  "same owner"
+ ],
+ [
+  "25123714",
+  "2026-12-12",
+  "DESeq2 analyses of breed- and race outcome-associated whole-blood RNA-seq respon",
+  "no single small zip"
+ ],
+ [
+  "25027516",
+  "2026-12-09",
+  "github.com/MethodsDev/Diff-Splice-Finder/count_introns",
+  "target not used in code"
+ ],
+ [
+  "23791986",
+  "2026-10-30",
+  "Analysis code for: Dengue virus serotype 3 exposure induces an early inflammator",
+  "no single small zip"
+ ],
+ [
+  "24938808",
+  "2026-12-07",
+  "Code and results for: Enhancing Statistical Rigor in Differential Expression Ana",
+  "INCLUDED"
+ ],
+ [
+  "24930306",
+  "2026-12-07",
+  "Analysis code for drought and heat stress responses in maize tissue microbiomes",
+  "INCLUDED"
+ ],
+ [
+  "24797559",
+  "2026-12-03",
+  "Single-cell RNA-seq analysis code: splenocytes and CD8 T cells from WT and MCT4 ",
+  "INCLUDED"
+ ],
+ [
+  "24792981",
+  "2026-12-03",
+  "How to trust AI for bioinformatics: Validated agentic workflows for public GEO g",
+  "no single small zip"
+ ],
+ [
+  "24785056",
+  "2026-12-03",
+  "duck-syrinx-multiome: analysis code for the duck syrinx left-right asymmetry and",
+  "no single small zip"
+ ],
+ [
+  "24756317",
+  "2026-12-02",
+  "Analysis code for: BRAF V600E versus RAS-mutant papillary thyroid carcinoma – tr",
+  "no single small zip"
+ ],
+ [
+  "24750606",
+  "2026-12-02",
+  "locienxhl/Gastruloid_SR: v1.0.0 - Manuscript Publication Release",
+  "no single small zip"
+ ],
+ [
+  "24679599",
+  "2026-11-30",
+  "niekwit/rna-seq-star-tetranscripts: v0.9.0",
+  "no single small zip"
+ ],
+ [
+  "24665611",
+  "2026-11-29",
+  "Strongylus vulgaris Reference Genome Post-Curation Annotation, Multiomics, and C",
+  "INCLUDED"
+ ],
+ [
+  "24597444",
+  "2026-11-27",
+  "QSARM: Quantitative Structure-Activity Relationship Modeler with multi-omics tar",
+  "no single small zip"
+ ],
+ [
+  "24562965",
+  "2026-11-26",
+  "R analysis scripts and processed data for Strain-Resolved Transcriptional Respon",
+  "no single small zip"
+ ],
+ [
+  "24540749",
+  "2026-11-25",
+  "Conteneurs Apptainer - pipeline persister cells",
+  "no single small zip"
+ ],
+ [
+  "24475067",
+  "2026-11-23",
+  "Reproduction code and analytical data for \"Genome architecture and duplication-a",
+  "no single small zip"
+ ],
+ [
+  "24463189",
+  "2026-11-23",
+  "OmicChain: certified, verifiable RNA-seq differential expression analyses",
+  "INCLUDED"
+ ],
+ [
+  "24213668",
+  "2026-11-14",
+  "Analysis code for: Caenorhabditis elegans HLH-30 has age-dependent effects on th",
+  "INCLUDED"
+ ],
+ [
+  "24395195",
+  "2026-11-20",
+  "niekwit/atac-seq: v0.4.0",
+  "no single small zip"
+ ],
+ [
+  "24381828",
+  "2026-11-19",
+  "RNASeq_Visualization_Workshop: RNA-seq QC and visualization in R with an interac",
+  "INCLUDED"
+ ]
+]

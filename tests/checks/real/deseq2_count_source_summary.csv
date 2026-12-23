@@ -1,0 +1,5 @@
+"method","counts","significant","significant_with_replaced_counts","opposite_direction","opposite_with_replaced_counts"
+"apeglm","original",6228,35,10,10
+"apeglm","replaced",6228,35,0,0
+"normal","original",6228,35,10,10
+"normal","replaced",6228,35,0,0

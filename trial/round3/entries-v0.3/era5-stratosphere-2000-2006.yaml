@@ -1,0 +1,31 @@
+id: era5-stratosphere-2000-2006
+title: ERA5 在 2000–2006 年平流层下部偏冷
+kind: dataset
+field: 气候与大气科学
+status: draft
+last_checked: 2026-12-22
+affected:
+  package: ERA5 再分析数据
+  ecosystem: 数据集
+  versions: ERA5 的 2000-01 至 2006-12 时段；修正版为 ERA5.1
+silent: true
+trigger:
+  code: 下载或分析了 2000–2006 年的 ERA5 高层数据，且没有换成 ERA5.1。
+  data: 主要是平流层下部和对流层顶附近的温度，也涉及平流层湿度和臭氧。对流层中下部差别很小。
+effect: 平流层下部温度偏冷，跨越 2000 或 2006 年的趋势分析可能出现虚假跳变。
+self_check:
+  - 确认研究的年份和气压层是否与受影响范围重叠。
+  - 用 ERA5.1 替换 2000–2006 年数据，重算趋势。
+fix: 2000–2006 年改用 ERA5.1，其余年份继续用 ERA5。
+evidence:
+  level: official        # 只有官方更正，没有下游重跑
+  summary: ECMWF 公开说明了偏差原因，并重新制作了这七年的数据。
+  caveat: 没有找到对下游论文的系统重跑。"虚假跳变"是根据偏差时段作出的推断。扫描规则用的 250 hPa 界线也是保守近似，不是官方界线。
+sources:
+  - {what: ECMWF 技术备忘录, url: "https://www.ecmwf.int/en/elibrary/81149-global-stratospheric-temperature-bias-and-other-stratospheric-aspects-era5-and"}
+  - {what: ERA5.1 数据集, url: "https://gdex.ucar.edu/datasets/d633002/"}
+detect:
+  rule: py_cds_request
+  dataset: '^reanalysis-era5-pressure-levels'
+  years: [2000, 2006]
+  max_hpa: 250

@@ -1,0 +1,32 @@
+id: era5-stratosphere-2000-2006
+title: ERA5 is too cold in the lower stratosphere for 2000-2006
+kind: dataset
+field: climate and atmospheric science
+status: draft
+last_checked: 2026-12-22
+affected:
+  package: ERA5 reanalysis data
+  ecosystem: dataset
+  versions: ERA5 for 2000-01 to 2006-12; the corrected version is ERA5.1
+silent: true
+trigger:
+  code: Upper-level ERA5 data for 2000-2006 were downloaded or analysed and not replaced with ERA5.1.
+  data: Mainly temperature in the lower stratosphere and near the tropopause, and also stratospheric humidity and ozone. Differences in the lower and middle troposphere are small.
+effect: Lower-stratospheric temperatures are too cold, so trend analyses that cross 2000 or 2006 may show false jumps.
+self_check:
+  - Run python checks/era5.py your_file.nc to see whether years and levels fall in the affected range. It cannot tell ERA5 from ERA5.1, so check the download source separately.
+  - Confirm whether the study's years and pressure levels overlap the affected range.
+  - Replace 2000-2006 with ERA5.1 and recompute the trend.
+fix: Use ERA5.1 for 2000-2006 and ERA5 for all other years.
+evidence:
+  level: official        # official correction only, no downstream re-run
+  summary: ECMWF documented the cause of the bias and reproduced the data for these seven years.
+  caveat: We found no systematic re-run of downstream papers. "False jumps" is inferred from the period of the bias. The 250 hPa limit in the scanner is a conservative approximation, not an official limit.
+sources:
+  - {what: ECMWF technical memorandum, url: "https://www.ecmwf.int/en/elibrary/81149-global-stratospheric-temperature-bias-and-other-stratospheric-aspects-era5-and"}
+  - {what: ERA5.1 dataset, url: "https://gdex.ucar.edu/datasets/d633002/"}
+detect:
+  rule: py_cds_request
+  dataset: '^reanalysis-era5-pressure-levels'
+  years: [2000, 2006]
+  max_hpa: 250

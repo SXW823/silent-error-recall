@@ -1,0 +1,37 @@
+id: deseq2-lfcshrink-replaced-counts
+title: DESeq2 lfcShrink 与 p 值使用了不同的计数
+kind: software
+field: 基因组学
+status: draft
+last_checked: 2026-12-22
+affected:
+  package: DESeq2
+  ecosystem: R
+  versions: ">=1.16.0"   # 起点依据审计者所说的 2017 年 4 月，未逐版核对；上限见 fix
+silent: true             # 1.54.1 之前没有提示
+trigger:
+  code: 先运行 DESeq()，再用 lfcShrink() 的 type = "apeglm" 或 "normal"，且未设 useReplaced = TRUE 或 minReplicatesForReplace = Inf。type = "ashr" 和未收缩的 results() 不受影响。
+  data: 某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。
+effect: p 值来自替换离群值后的计数，收缩后的倍数变化却来自原始计数。个别基因的变化方向可能与检验结果相反。
+self_check:
+  - 查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。
+  - 对显著基因，比较收缩前后 log2FoldChange 的正负号。
+  - 为方向改变的基因画出每个样本的计数。
+fix: 正式版 1.54.1 起可设 useReplaced = TRUE；旧版可在 DESeq() 中设 minReplicatesForReplace = Inf。1.54.1 的默认输出没有改变。开发版 1.55.6 起，DESeq() 不再自动替换离群值。
+evidence:
+  level: rerun
+  summary: 一份预印本重跑了 190 个队列，其中 175 个受影响。作者称 93.7% 的主要结论不变，但很多单个基因的数值改变。
+  caveat: 预印本未经同行评审，由独立研究者借助 AI 智能体完成。维护者最初认为这是有意的设计，后来增加了选项和警告，因此是否称为"错误"存在争议。
+sources:
+  - {what: 问题报告与维护者回复, url: "https://github.com/thelovelab/DESeq2/issues/136"}
+  - {what: 官方更新日志, url: "https://bioconductor.org/packages/release/bioc/news/DESeq2/NEWS"}
+  - {what: 190 个队列的预印本, url: "https://zenodo.org/records/24976063"}
+detect:
+  rule: r_call
+  function: lfcShrink
+  namespaces: [DESeq2]
+  min_replicates: 7        # DESeq() 的默认 minReplicatesForReplace
+  none:
+    - {arg: type, is: ['"ashr"'], affected: ['"apeglm"', '"normal"']}
+    - {arg: useReplaced, is: ["TRUE", "T"]}
+  file_none: ['minReplicatesForReplace\s*=\s*Inf']

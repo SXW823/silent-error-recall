@@ -1,0 +1,201 @@
+{
+ "deseq2/24213668": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24213668/hlh30-rnaseq-1.0.0/bin/deseq2.R",
+   "line": 289,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24213668/hlh30-rnaseq-1.0.0/bin/deseq2.R",
+   "line": 371,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24213668/hlh30-rnaseq-1.0.0/bin/deseq2.R",
+   "line": 437,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/24381828": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24381828/dgunasekaran-RNASeq_Visualization_Workshop-c6c869d/R/helpers.R",
+   "line": 303,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24381828/dgunasekaran-RNASeq_Visualization_Workshop-c6c869d/R/helpers.R",
+   "line": 307,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24381828/dgunasekaran-RNASeq_Visualization_Workshop-c6c869d/scripts/workshop_helpers.R",
+   "line": 476,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/24463189": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24463189/UR24144-ProDiCeT-OmicChain-040edeb/de_core.R",
+   "line": 79,
+   "version": "1.50.2",
+   "note": "文件中未见加载语句",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/24665611": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24665611/Svul_Multiomics_Reviewer_Pipeline_v1.0.0/scripts/07_differential_expression/step07_05_deseq2_contrasts.R",
+   "line": 248,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  },
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/24665611/Svul_Multiomics_Reviewer_Pipeline_v1.0.0/scripts/07_differential_expression/step07_05_deseq2_contrasts.R",
+   "line": 389,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/24797559": [],
+ "deseq2/24930306": [],
+ "deseq2/24938808": [],
+ "deseq2/25208939": [],
+ "deseq2/25218573": [],
+ "deseq2/25278575": [
+  {
+   "id": "deseq2-lfcshrink-replaced-counts",
+   "title": "DESeq2 lfcShrink 与 p 值使用了不同的计数",
+   "file": "deseq2/25278575/B-Less_PMOS-main/bin/B-less_PMOS_tools.R",
+   "line": 1141,
+   "version": "未知",
+   "note": "",
+   "data_condition": "某组至少有 7 个重复，并且确实有离群计数被替换。只看代码无法判断这一点。",
+   "self_check": [
+    "查看 summary(res) 中的 outliers 一行，以及 assays(dds) 里是否有 replaceCounts。",
+    "对显著基因，比较收缩前后 log2FoldChange 的正负号。",
+    "为方向改变的基因画出每个样本的计数。"
+   ],
+   "evidence": "rerun"
+  }
+ ],
+ "deseq2/25390049": [],
+ "deseq2/25507072": [],
+ "torch/5534091": [
+  {
+   "id": "pytorch-numpy-worker-seed",
+   "title": "PyTorch 多进程加载数据时 NumPy 随机数重复",
+   "file": "torch/5534091/Jorge-Mendes-ScaledYOLOv4-6768003/utils/datasets.py",
+   "line": 489,
+   "version": "未知",
+   "note": "DataLoader 位于 datasets.py:65",
+   "data_condition": "与数据无关。需要以 fork 方式启动进程，这是 Linux 的常见情形。",
+   "self_check": [
+    "打印每个 worker 前几个样本的随机数，看是否相同。"
+   ],
+   "evidence": "prevalence"
+  }
+ ],
+ "torch/5557245": [],
+ "torch/5575758": [],
+ "torch/5701405": [],
+ "torch/5775298": [],
+ "torch/5803576": [],
+ "torch/6408478": [],
+ "torch/6846270": [],
+ "torch/7391177": [],
+ "torch/7925667": [],
+ "era5/19944679": [],
+ "era5/23352920": [],
+ "era5/25395434": [],
+ "era5/25488619": [],
+ "era5/25503576": [],
+ "era5/25510096": [],
+ "era5/25536741": [],
+ "era5/25538026": []
+}

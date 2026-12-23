@@ -1,0 +1,188 @@
+[
+ [
+  "8069445",
+  "2021-05-01",
+  "mpctoolbox - Tools for model predictive control using casadi",
+  "target not used in code"
+ ],
+ [
+  "7925667",
+  "2020-11-11",
+  "Detoxify",
+  "INCLUDED"
+ ],
+ [
+  "7821601",
+  "2021-01-16",
+  "PIQA v1.1.0",
+  "target not used in code"
+ ],
+ [
+  "7821591",
+  "2021-01-16",
+  "SPIQ v0.0.2-beta",
+  "no single small zip"
+ ],
+ [
+  "7391177",
+  "2020-10-01",
+  "Transformers: State-of-the-Art Natural Language Processing",
+  "INCLUDED"
+ ],
+ [
+  "7093550",
+  "2021-10-04",
+  "CYCLEGAN Model for Mammogram Low-to-High Breast Density Translation (Trained on ",
+  "no single small zip"
+ ],
+ [
+  "7031735",
+  "2021-08-12",
+  "DCGAN Model for Mammogram Calcification Region of Interest Generation (Trained o",
+  "no single small zip"
+ ],
+ [
+  "6846270",
+  "2020-05-11",
+  "Holocron",
+  "INCLUDED"
+ ],
+ [
+  "6647242",
+  "2021-08-12",
+  "DCGAN Model for Mammogram Mass Region of Interest Generation (Trained on OPTIMAM",
+  "no single small zip"
+ ],
+ [
+  "6408478",
+  "2021-10-01",
+  "ProLoaF: v0.2.2",
+  "INCLUDED"
+ ],
+ [
+  "5803576",
+  "2021-12-24",
+  "yalaudah/facies_classification_benchmark: v1.3 Bug fixes",
+  "INCLUDED"
+ ],
+ [
+  "5775298",
+  "2021-12-13",
+  "snu-mllab/preemptive-robustification: First release",
+  "INCLUDED"
+ ],
+ [
+  "5770244",
+  "2021-12-09",
+  "flowTorch - a Python library for analysis and reduced order modeling of fluid fl",
+  "target not used in code"
+ ],
+ [
+  "5746474",
+  "2021-12-01",
+  "Farabio: Deep learning for biomedical imaging",
+  "no single small zip"
+ ],
+ [
+  "5718950",
+  "2021-11-22",
+  "SAHI: A lightweight vision library for performing large scale object detection a",
+  "no single small zip"
+ ],
+ [
+  "5716565",
+  "2021-11-21",
+  "snu-mllab/EDAC: First release",
+  "same owner"
+ ],
+ [
+  "5701405",
+  "2021-11-14",
+  "ultralytics/yolov3: v9.6.0 - YOLOv5 v6.0 release compatibility update for YOLOv3",
+  "INCLUDED"
+ ],
+ [
+  "5641427",
+  "2021-11-03",
+  "ritchieng/eigenvectors-from-eigenvalues: Stable Non-optimized PyTorch Eigenvecto",
+  "target not used in code"
+ ],
+ [
+  "5630282",
+  "2020-01-11",
+  "torch-optimizer -- collection of optimization algorithms for PyTorch.",
+  "no single small zip"
+ ],
+ [
+  "5607491",
+  "2021-10-28",
+  "dionhaefner/pyhpc-benchmarks: v3.0",
+  "target not used in code"
+ ],
+ [
+  "5604902",
+  "2021-10-27",
+  "Expressive Aliens - Laban Effort Factors for Non-Anthropomorphic Morphologies",
+  "no single small zip"
+ ],
+ [
+  "5575758",
+  "2021-10-18",
+  "TorchGAN: A Flexible Framework for GAN Training and Evaluation",
+  "INCLUDED"
+ ],
+ [
+  "5571161",
+  "2021-10-15",
+  "keonlee9420/Daft-Exprt: v1.0.1",
+  "no single small zip"
+ ],
+ [
+  "5569573",
+  "2021-10-07",
+  "BezierGAN - Synthetic breast mass ROI generator using arbitrary Bezier curves",
+  "no single small zip"
+ ],
+ [
+  "5560134",
+  "2021-10-10",
+  "Torch Time Stretch",
+  "target not used in code"
+ ],
+ [
+  "5558033",
+  "2021-10-08",
+  "GageDeZoort/interaction_network_paper: Interaction Networks for GNN-based Partic",
+  "no single small zip"
+ ],
+ [
+  "5557245",
+  "2021-09-10",
+  "pykale",
+  "INCLUDED"
+ ],
+ [
+  "5555737",
+  "2021-08-05",
+  "Torch Pitch Shift",
+  "target not used in code"
+ ],
+ [
+  "5551061",
+  "2021-10-05",
+  "Pre-trained Pytorch Models used for IEEE Signal Processing Letters paper titled ",
+  "no single small zip"
+ ],
+ [
+  "5539915",
+  "2021-09-29",
+  "MBARI Monterey Bay Benthic Object Detector",
+  "no single small zip"
+ ],
+ [
+  "5534091",
+  "2021-06-16",
+  "Implementation of Scaled-YOLOv4 using PyTorch framework",
+  "INCLUDED"
+ ]
+]
