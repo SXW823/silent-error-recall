@@ -4,6 +4,8 @@ Known problems in research software and data that **raise no error but quietly c
 
 Status: v0.5.0, proof of concept. The 5 entries have not been reviewed by domain experts, and nobody outside the project has tried the self-checks yet.
 
+Preprint: [10.5281/zenodo.25576474](https://doi.org/10.5281/zenodo.25576474) (not peer reviewed). It describes the list, the self-checks and the trials.
+
 ## The first 5 entries
 
 | Problem | Field | Evidence type |
@@ -92,4 +94,10 @@ Corrections and new entries are welcome as issues. Please include the affected v
 
 ## Licence and citation
 
-Code (`check.py`, `checks/`, `tests/`, and the scripts in `trial/`) is under the [MIT License](LICENSE). Entries, documentation and trial records are under [CC BY 4.0](LICENSE-CC-BY-4.0.md). To cite, see [CITATION.cff](CITATION.cff).
+Code (`check.py`, `checks/`, `tests/`, and the scripts in `trial/`) is under the [MIT License](LICENSE). Entries, documentation and trial records are under [CC BY 4.0](LICENSE-CC-BY-4.0.md).
+
+To cite this work, please cite the preprint:
+
+> Wang, S. (2026). *A Recall List for Silent Errors in Research Software and Data: Five Structured Entries and a Proof-of-Concept Audit*. Zenodo. https://doi.org/10.5281/zenodo.25576474
+
+This DOI is for version 1 of the preprint. [10.5281/zenodo.25576473](https://doi.org/10.5281/zenodo.25576473) always points to the latest version. Machine-readable details are in [CITATION.cff](CITATION.cff).
